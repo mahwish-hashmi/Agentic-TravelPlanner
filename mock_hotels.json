@@ -1,0 +1,30 @@
+[
+  { "city": "Paris", "name": "Hotel Lumiere", "rating": 4.5, "price": 120 },
+  { "city": "Paris", "name": "Eiffel Stay", "rating": 4.0, "price": 95 },
+  { "city": "Paris", "name": "Parisian Comfort", "rating": 4.2, "price": 110 },
+  { "city": "Paris", "name": "Seine View Hotel", "rating": 4.7, "price": 180 },
+  { "city": "Paris", "name": "Montmartre Inn", "rating": 3.9, "price": 80 },
+  { "city": "Paris", "name": "Luxury Champs Elysees", "rating": 4.9, "price": 250 },
+
+  { "city": "London", "name": "Westminster Suites", "rating": 4.6, "price": 200 },
+  { "city": "London", "name": "Thames Riverside Hotel", "rating": 4.3, "price": 170 },
+  { "city": "London", "name": "Buckingham Stay", "rating": 4.8, "price": 230 },
+  { "city": "London", "name": "Budget London Lodge", "rating": 3.8, "price": 90 },
+
+  { "city": "New York", "name": "Manhattan Grand", "rating": 4.7, "price": 220 },
+  { "city": "New York", "name": "Times Square Inn", "rating": 4.2, "price": 180 },
+  { "city": "New York", "name": "Central Park View", "rating": 4.9, "price": 300 },
+  { "city": "New York", "name": "Brooklyn Budget Stay", "rating": 3.7, "price": 85 },
+
+  { "city": "Rome", "name": "Colosseum Palace Hotel", "rating": 4.6, "price": 160 },
+  { "city": "Rome", "name": "Vatican View Inn", "rating": 4.4, "price": 140 },
+  { "city": "Rome", "name": "Roman Holiday Stay", "rating": 3.9, "price": 90 },
+
+  { "city": "Istanbul", "name": "Bosphorus View Hotel", "rating": 4.8, "price": 190 },
+  { "city": "Istanbul", "name": "Sultanahmet Boutique", "rating": 4.5, "price": 130 },
+  { "city": "Istanbul", "name": "Budget Anatolia Inn", "rating": 3.8, "price": 70 },
+
+  { "city": "Delhi", "name": "Connaught Place Residency", "rating": 4.4, "price": 100 },
+  { "city": "Delhi", "name": "South Delhi Comfort", "rating": 4.1, "price": 85 },
+  { "city": "Delhi", "name": "Luxury Delhi Palace", "rating": 4.9, "price": 220 }
+]
